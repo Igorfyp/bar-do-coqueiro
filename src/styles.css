@@ -161,3 +161,10 @@
   height: 100dvh;
   border: 0;
 }
+
+/* Hide the complete Lovable branding widget globally on every route. */
+#lovable-badge {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
